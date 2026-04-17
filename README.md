@@ -1,1 +1,2 @@
 # SSL_Descole_Facundo
+Este es mi repositorio para la cursada de Sintaxis y Semantica de los Lenguajes
